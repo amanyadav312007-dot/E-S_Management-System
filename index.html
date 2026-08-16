@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIQUE ERP - Student Enrollment & Training Management System</title>
+    <meta name="description" content="UNIQUE ERP is an Education ERP and Training Management System designed to help educational institutions and training organizations manage the complete student lifecycle.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f4f9e8',
+                            100: '#e5f3c9',
+                            200: '#ceea97',
+                            300: '#b0dc5d',
+                            400: '#94cb2d',
+                            500: '#7ab800', /* Unique ERP Apple Green */
+                            600: '#689d00',
+                            700: '#527e00',
+                            800: '#3e6000',
+                            900: '#233848', /* Unique ERP Navy */
+                            950: '#17232e',
+                        },
+                        navyBrand: {
+                            500: '#283845',
+                            600: '#1f2d39',
+                            700: '#192530',
+                            800: '#131d26',
+                            900: '#0c131a',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'Inter', 'sans-serif'],
+                        outfit: ['Outfit', 'sans-serif'],
+                        poppins: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- React 18 & Babel UMD -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        /* UNIQUE ERP Brand Theme Custom Styling */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+        }
+        .glass-dark {
+            background: rgba(40, 56, 69, 0.95);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #233848 0%, #7ab800 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #7ab800 0%, #689d00 100%);
+        }
+        .gradient-navy {
+            background: linear-gradient(135deg, #283845 0%, #17232e 100%);
+        }
+        .gradient-bg-subtle {
+            background: linear-gradient(135deg, #f4f9e8 0%, #eef5e2 100%);
+        }
+
+        /* Angled Parallelogram Banner Header (Matching the exact banner in image) */
+        .angled-banner {
+            background-color: #84BD00;
+            clip-path: polygon(0 0, 85% 0, 100% 100%, 0% 100%);
+        }
+        .angled-banner-dark {
+            background-color: #283845;
+            clip-path: polygon(0 0, 100% 0, 85% 100%, 0% 100%);
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #7ab800;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #689d00;
+        }
+
+        /* Certificate Print styling */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printable-certificate, #printable-certificate * {
+                visibility: visible;
+            }
+            #printable-certificate {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-500 selection:text-white">
+    <div id="root"></div>
+
+    <script type="text/babel" src="js/mockData.js"></script>
+    <script type="text/babel" src="js/app.js"></script>
+</body>
+</html>
